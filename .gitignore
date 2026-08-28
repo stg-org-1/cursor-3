@@ -4,6 +4,7 @@
 # coderoi:end
 
 node_modules/
+.env
 test-results/
 playwright-report/
 blob-report/
